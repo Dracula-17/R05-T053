@@ -1,0 +1,22 @@
+Using bats: /opt/homebrew/bin/bats
+Exercise:   /Users/devil/Desktop/homework/exercises/practice/ocr-numbers
+
+[m1.sh] KILLED — m1: row-count check uses != 0 instead of != 0 — changed modulo from 4 to 2
+[m2.sh] KILLED — m2: row-count check removed entirely
+[m3.sh] KILLED — m3: column-count check uses modulo 2 instead of 3
+[m4.sh] KILLED — m4: column-count check removed entirely
+[m5.sh] KILLED — m5: row-count error message text is wrong (says "columns" instead of "lines")
+[m6.sh] KILLED — m6: row-count check uses == 0 instead of != 0
+[m7.sh] SURVIVED — m7: column-count check compares length of lines[1] instead of lines[0]
+  (all existing tests passed despite the mutation)
+[m8.sh] KILLED — m8: row-count check uses == 3 instead of != 0 — only catches 3-line inputs, not 2-line inputs
+
+=== Summary ===
+  [m1.sh] KILLED — m1: row-count check uses != 0 instead of != 0 — changed modulo from 4 to 2
+  [m2.sh] KILLED — m2: row-count check removed entirely
+  [m3.sh] KILLED — m3: column-count check uses modulo 2 instead of 3
+  [m4.sh] KILLED — m4: column-count check removed entirely
+  [m5.sh] KILLED — m5: row-count error message text is wrong (says "columns" instead of "lines")
+  [m6.sh] KILLED — m6: row-count check uses == 0 instead of != 0
+  [m7.sh] SURVIVED — m7: column-count check compares length of lines[1] instead of lines[0]
+  [m8.sh] KILLED — m8: row-count check uses == 3 instead of != 0 — only catches 3-line inputs, not 2-line inputs

@@ -1,0 +1,2 @@
+# python3 bin/generate_tests ocr-numbers
+# (no output = success; ocr_numbers.bats regenerated without errors)
