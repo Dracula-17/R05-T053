@@ -1,7 +1,7 @@
 #!/usr/bin/env bats
 load bats-extra
 
-# generated on 2026-11-08T06:23:17+00:00
+# generated on 2026-11-30T09:47:56+00:00
 
 test_recognizes_0() { # @test
     # [[ $BATS_RUN_SKIPPED == "true" ]] || skip
@@ -220,4 +220,14 @@ test_no_input() { # @test
     run bash ocr_numbers.sh
     assert_success
     assert_output ""
+}
+
+test_input_with_two_lines_raises_an_error() { # @test
+    [[ $BATS_RUN_SKIPPED == "true" ]] || skip
+    run bash ocr_numbers.sh << INPUT
+   
+   
+INPUT
+    assert_failure
+    assert_output "Number of input lines is not a multiple of four"
 }

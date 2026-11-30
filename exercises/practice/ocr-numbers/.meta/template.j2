@@ -21,3 +21,13 @@ test_no_input() { # @test
     assert_success
     assert_output ""
 }
+
+test_input_with_two_lines_raises_an_error() { # @test
+    [[ $BATS_RUN_SKIPPED == "true" ]] || skip
+    run bash {{ solution }} << INPUT
+   
+   
+INPUT
+    assert_failure
+    assert_output "Number of input lines is not a multiple of four"
+}
